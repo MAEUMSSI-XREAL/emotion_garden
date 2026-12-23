@@ -1,0 +1,61 @@
+﻿code,emotion,num,type,name_ko,polygon_cap,source,file
+plant_joy_001,joy,001,꽃,노란 튤립,10000,new,models/joy/plant_joy_001.fbx
+plant_joy_002,joy,002,꽃,데이지,10000,new,models/joy/plant_joy_002.fbx
+plant_joy_003,joy,003,꽃,작은 해바라기,10000,new,models/joy/plant_joy_003.fbx
+plant_joy_004,joy,004,꽃,둥근 폼폼 꽃,10000,new,models/joy/plant_joy_004.fbx
+plant_joy_005,joy,005,풀,통통한 클로버,10000,new,models/joy/plant_joy_005.fbx
+plant_joy_006,joy,006,풀,노란 강아지풀,10000,new,models/joy/plant_joy_006.fbx
+plant_joy_007,joy,007,돌,둥근 호박색 조약돌,5000,new,models/joy/plant_joy_007.fbx
+plant_joy_008,joy,008,돌,금가루 박힌 돌,5000,new,models/joy/plant_joy_008.fbx
+plant_joy_009,joy,009,작은나무,금빛 묘목,12000,existing,models/joy/plant_joy_009.fbx
+plant_joy_010,joy,010,큰나무,금빛 은행나무,20000,new,models/joy/plant_joy_010.fbx
+plant_sadness_001,sadness,001,꽃,푸른 초롱꽃,10000,existing,models/sadness/plant_sadness_001.fbx
+plant_sadness_002,sadness,002,꽃,물망초,10000,new,models/sadness/plant_sadness_002.fbx
+plant_sadness_003,sadness,003,꽃,푸른 수국,10000,new,models/sadness/plant_sadness_003.fbx
+plant_sadness_004,sadness,004,꽃,늘어진 꽃잎 아이리스,10000,new,models/sadness/plant_sadness_004.fbx
+plant_sadness_005,sadness,005,풀,길게 늘어진 푸른 풀,10000,new,models/sadness/plant_sadness_005.fbx
+plant_sadness_006,sadness,006,풀,이슬 맺힌 풀,10000,new,models/sadness/plant_sadness_006.fbx
+plant_sadness_007,sadness,007,돌,물방울 모양 푸른 수정,5000,new,models/sadness/plant_sadness_007.fbx
+plant_sadness_008,sadness,008,바닥,푸른 징검돌 길,3000,new,models/sadness/plant_sadness_008.fbx
+plant_sadness_009,sadness,009,작은나무,작은 푸른 버드나무,12000,new,models/sadness/plant_sadness_009.fbx
+plant_sadness_010,sadness,010,큰나무,푸른 수양버들,20000,new,models/sadness/plant_sadness_010.fbx
+plant_anger_001,anger,001,꽃,꽃무릇,10000,new,models/anger/plant_anger_001.fbx
+plant_anger_002,anger,002,꽃,엉겅퀴,10000,new,models/anger/plant_anger_002.fbx
+plant_anger_003,anger,003,꽃,불꽃 모양 맨드라미,10000,new,models/anger/plant_anger_003.fbx
+plant_anger_004,anger,004,꽃,가시 장미,10000,new,models/anger/plant_anger_004.fbx
+plant_anger_005,anger,005,풀,산호빛 고사리,10000,existing,models/anger/plant_anger_005.fbx
+plant_anger_006,anger,006,풀,끝이 뾰족한 붉은 풀,10000,new,models/anger/plant_anger_006.fbx
+plant_anger_007,anger,007,돌,각진 붉은 결정,5000,new,models/anger/plant_anger_007.fbx
+plant_anger_008,anger,008,돌,빛나는 균열 붉은 돌,5000,new,models/anger/plant_anger_008.fbx
+plant_anger_009,anger,009,작은나무,붉은 단풍 묘목,12000,new,models/anger/plant_anger_009.fbx
+plant_anger_010,anger,010,큰나무,붉은 단풍나무,20000,new,models/anger/plant_anger_010.fbx
+plant_confusion_001,confusion,001,꽃,보랏빛 반투명 백합,10000,existing,models/confusion/plant_confusion_001.fbx
+plant_confusion_002,confusion,002,꽃,나선형 꽃잎 꽃,10000,new,models/confusion/plant_confusion_002.fbx
+plant_confusion_003,confusion,003,꽃,반투명 나팔꽃,10000,new,models/confusion/plant_confusion_003.fbx
+plant_confusion_004,confusion,004,꽃,해파리 같은 반투명 꽃,10000,new,models/confusion/plant_confusion_004.fbx
+plant_confusion_005,confusion,005,풀,동그랗게 말린 보라 덩굴,10000,new,models/confusion/plant_confusion_005.fbx
+plant_confusion_006,confusion,006,풀,꼬인 보라 풀,10000,existing,models/confusion/plant_confusion_006.fbx
+plant_confusion_007,confusion,007,돌,나선 무늬 자수정,5000,new,models/confusion/plant_confusion_007.fbx
+plant_confusion_008,confusion,008,돌,반투명 보라 수정 군집,5000,new,models/confusion/plant_confusion_008.fbx
+plant_confusion_009,confusion,009,작은나무,가지가 꼬인 보라 묘목,12000,new,models/confusion/plant_confusion_009.fbx
+plant_confusion_010,confusion,010,큰나무,꼬인 줄기 보라 등나무,20000,new,models/confusion/plant_confusion_010.fbx
+plant_calm_001,calm,001,꽃,은방울꽃,10000,existing,models/calm/plant_calm_001.fbx
+plant_calm_002,calm,002,꽃,흰 연꽃,10000,new,models/calm/plant_calm_002.fbx
+plant_calm_003,calm,003,꽃,안개꽃,10000,new,models/calm/plant_calm_003.fbx
+plant_calm_004,calm,004,꽃,흰 별꽃 무리,10000,existing,models/calm/plant_calm_004.fbx
+plant_calm_005,calm,005,풀,낮게 깔린 흰 이끼,10000,new,models/calm/plant_calm_005.fbx
+plant_calm_006,calm,006,풀,은빛 쑥,10000,new,models/calm/plant_calm_006.fbx
+plant_calm_007,calm,007,돌,납작하고 매끈한 흰 돌,5000,new,models/calm/plant_calm_007.fbx
+plant_calm_008,calm,008,돌,이끼 덮인 흰 바위,5000,existing,models/calm/plant_calm_008.fbx
+plant_calm_009,calm,009,작은나무,둥근 수관 흰 꽃나무,12000,new,models/calm/plant_calm_009.fbx
+plant_calm_010,calm,010,큰나무,큰 흰 목련나무,20000,new,models/calm/plant_calm_010.fbx
+plant_achievement_001,achievement,001,꽃,노란 별백합,10000,existing,models/achievement/plant_achievement_001.fbx
+plant_achievement_002,achievement,002,꽃,금빛 글라디올러스,10000,new,models/achievement/plant_achievement_002.fbx
+plant_achievement_003,achievement,003,꽃,별 모양 금빛 꽃,10000,new,models/achievement/plant_achievement_003.fbx
+plant_achievement_004,achievement,004,꽃,탑 모양 금빛 루피너스,10000,new,models/achievement/plant_achievement_004.fbx
+plant_achievement_005,achievement,005,풀,빛나는 씨앗 달린 풀,10000,new,models/achievement/plant_achievement_005.fbx
+plant_achievement_006,achievement,006,풀,금빛 보리 이삭,10000,new,models/achievement/plant_achievement_006.fbx
+plant_achievement_007,achievement,007,돌,위로 솟은 금빛 결정,5000,new,models/achievement/plant_achievement_007.fbx
+plant_achievement_008,achievement,008,돌,금광석,5000,new,models/achievement/plant_achievement_008.fbx
+plant_achievement_009,achievement,009,작은나무,열매 달린 금빛 묘목,12000,new,models/achievement/plant_achievement_009.fbx
+plant_achievement_010,achievement,010,큰나무,열매가 빛나는 금빛 큰 나무,20000,new,models/achievement/plant_achievement_010.fbx
