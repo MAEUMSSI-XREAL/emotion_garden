@@ -11,13 +11,13 @@ plant_joy_009,joy,009,작은나무,금빛 묘목,1.5,1.22,2000,existing,joy/plan
 plant_joy_010,joy,010,큰나무,금빛 은행나무,3.0,3.04,2837,new,joy/plant_joy_010.fbx
 plant_joy_011,joy,011,꽃,별 바람개비 꽃,0.6,0.39,1254,new,joy/plant_joy_011.fbx
 plant_joy_012,joy,012,꽃,방울 빛 꽃,0.5,0.32,1378,new,joy/plant_joy_012.fbx
-plant_joy_013,joy,013,꽃,금잔화,0.5,0.32,925,new,joy/plant_joy_013.fbx
+plant_joy_013,joy,013,꽃,금잔화,0.5,0.32,989,new,joy/plant_joy_013.fbx
 plant_joy_014,joy,014,꽃,노란 프리지아,0.6,0.37,782,new,joy/plant_joy_014.fbx
 plant_joy_015,joy,015,꽃,주황 코스모스,0.7,0.4,689,new,joy/plant_joy_015.fbx
-plant_joy_016,joy,016,잡초,햇살 잔디 덤불,0.4,0.33,598,new,joy/plant_joy_016.fbx
+plant_joy_016,joy,016,잡초,햇살 잔디 덤불,0.4,0.33,674,new,joy/plant_joy_016.fbx
 plant_joy_017,joy,017,식물,주황 꽈리,0.6,0.34,941,new,joy/plant_joy_017.fbx
 plant_joy_018,joy,018,식물,노란 다육 로제트,0.3,0.62,989,new,joy/plant_joy_018.fbx
-plant_joy_019,joy,019,돌,태양 무늬 돌,0.2,0.25,991,new,joy/plant_joy_019.fbx
+plant_joy_019,joy,019,돌,태양 무늬 돌,0.2,0.25,990,new,joy/plant_joy_019.fbx
 plant_joy_020,joy,020,수정,시트린 수정 바위,0.5,0.45,989,new,joy/plant_joy_020.fbx
 plant_sadness_001,sadness,001,꽃,푸른 초롱꽃,0.5,0.44,999,existing,sadness/plant_sadness_001.fbx
 plant_sadness_002,sadness,002,꽃,물망초,0.35,0.35,1687,new,sadness/plant_sadness_002.fbx
@@ -33,7 +33,7 @@ plant_sadness_011,sadness,011,돌,푸른 수정 바위,0.5,0.33,935,new,sadness/
 plant_sadness_012,sadness,012,꽃,이슬 잎 꽃봉오리,0.6,0.36,1466,new,sadness/plant_sadness_012.fbx
 plant_sadness_013,sadness,013,꽃,고개 숙인 푸른 수선화,0.6,0.43,939,new,sadness/plant_sadness_013.fbx
 plant_sadness_014,sadness,014,꽃,수레국화,0.6,0.34,691,new,sadness/plant_sadness_014.fbx
-plant_sadness_015,sadness,015,꽃,푸른 제비꽃 무리,0.25,0.35,667,new,sadness/plant_sadness_015.fbx
+plant_sadness_015,sadness,015,꽃,푸른 제비꽃 무리,0.25,0.35,989,new,sadness/plant_sadness_015.fbx
 plant_sadness_016,sadness,016,잡초,푸른 부들,0.8,0.59,713,new,sadness/plant_sadness_016.fbx
 plant_sadness_017,sadness,017,식물,늘어진 푸른 아이비,0.4,0.94,492,new,sadness/plant_sadness_017.fbx
 plant_sadness_018,sadness,018,식물,눈물 열매 덩굴,0.6,0.61,986,new,sadness/plant_sadness_018.fbx
@@ -79,7 +79,7 @@ plant_confusion_017,confusion,017,잡초,물음표 새싹,0.5,0.22,990,new,confu
 plant_confusion_018,confusion,018,식물,떠 있는 에어플랜트,0.5,0.44,635,new,confusion/plant_confusion_018.fbx
 plant_confusion_019,confusion,019,식물,뇌 모양 보라 이끼,0.3,0.58,990,new,confusion/plant_confusion_019.fbx
 plant_confusion_020,confusion,020,돌,미로 구멍 돌,0.5,0.36,989,new,confusion/plant_confusion_020.fbx
-plant_confusion_021,confusion,021,수정,홀로그램 수정 바위,0.6,0.34,856,new,confusion/plant_confusion_021.fbx
+plant_confusion_021,confusion,021,수정,홀로그램 수정 바위,0.6,0.34,864,new,confusion/plant_confusion_021.fbx
 plant_calm_001,calm,001,꽃,은방울꽃,0.3,0.36,2000,existing,calm/plant_calm_001.fbx
 plant_calm_002,calm,002,꽃,흰 연꽃,0.35,0.49,1500,new,calm/plant_calm_002.fbx
 plant_calm_003,calm,003,꽃,안개꽃,0.5,0.58,2127,new,calm/plant_calm_003.fbx
@@ -93,12 +93,12 @@ plant_calm_010,calm,010,큰나무,큰 흰 목련나무,3.0,3.14,3963,new,calm/pl
 plant_calm_011,calm,011,꽃,빛나는 버섯 무리,0.5,0.32,1104,new,calm/plant_calm_011.fbx
 plant_calm_012,calm,012,돌,이끼 돌탑,0.6,0.42,1052,new,calm/plant_calm_012.fbx
 plant_calm_013,calm,013,꽃,흰 작약,0.6,0.39,714,new,calm/plant_calm_013.fbx
-plant_calm_014,calm,014,꽃,목화,0.7,0.35,965,new,calm/plant_calm_014.fbx
+plant_calm_014,calm,014,꽃,목화,0.7,0.35,990,new,calm/plant_calm_014.fbx
 plant_calm_015,calm,015,꽃,흰 히아신스,0.5,0.31,989,new,calm/plant_calm_015.fbx
 plant_calm_016,calm,016,잡초,은빛 억새,0.9,0.71,622,new,calm/plant_calm_016.fbx
 plant_calm_017,calm,017,식물,작은 대나무 덤불,0.9,0.51,725,new,calm/plant_calm_017.fbx
 plant_calm_018,calm,018,식물,램즈이어,0.4,0.61,597,new,calm/plant_calm_018.fbx
-plant_calm_019,calm,019,바닥,물결 모래판,0.1,0.64,1000,new,calm/plant_calm_019.fbx
+plant_calm_019,calm,019,바닥,물결 모래판,0.1,0.64,946,new,calm/plant_calm_019.fbx
 plant_calm_020,calm,020,수정,문스톤 바위,0.4,0.32,990,new,calm/plant_calm_020.fbx
 plant_achievement_001,achievement,001,꽃,노란 별백합,0.8,0.58,1999,existing,achievement/plant_achievement_001.fbx
 plant_achievement_002,achievement,002,꽃,금빛 글라디올러스,1.0,0.24,1500,new,achievement/plant_achievement_002.fbx
