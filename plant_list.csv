@@ -108,7 +108,7 @@ plant_calm_017,calm,017,식물,작은 대나무 덤불,0.9,0.51,725,new,calm/pla
 plant_calm_018,calm,018,식물,램즈이어,0.4,0.61,597,new,calm/plant_calm_018.fbx
 plant_calm_019,calm,019,바닥,물결 모래판,0.1,0.64,946,new,calm/plant_calm_019.fbx
 plant_calm_020,calm,020,수정,문스톤 바위,0.4,0.32,990,new,calm/plant_calm_020.fbx
-rare_calm_001,calm,R01,레어·구조물,정자,3.2,3.69,938,rare,calm/rare_calm_001.fbx
+rare_calm_001,calm,R01,레어·구조물,정자,3.2,3.7,908,rare,calm/rare_calm_001.fbx
 rare_calm_002,calm,R02,레어·석상,잠든 여우 석상,0.55,0.59,980,rare,calm/rare_calm_002.fbx
 plant_achievement_001,achievement,001,꽃,노란 별백합,0.8,0.58,1999,existing,achievement/plant_achievement_001.fbx
 plant_achievement_002,achievement,002,꽃,금빛 글라디올러스,1.0,0.24,1500,new,achievement/plant_achievement_002.fbx
@@ -130,5 +130,5 @@ plant_achievement_017,achievement,017,식물,월계수 덤불,0.8,0.74,751,new,a
 plant_achievement_018,achievement,018,식물,금귤 덤불,0.7,0.67,736,new,achievement/plant_achievement_018.fbx
 plant_achievement_019,achievement,019,돌,계단 돌,0.35,0.38,972,new,achievement/plant_achievement_019.fbx
 plant_achievement_020,achievement,020,수정,왕관 수정 바위,0.5,0.56,960,new,achievement/plant_achievement_020.fbx
-rare_achievement_001,achievement,R01,레어·나무,엄청나게 큰 나무,6,6.22,900,rare,achievement/rare_achievement_001.fbx
+rare_achievement_001,achievement,R01,레어·나무,엄청나게 큰 나무,6,6.19,858,rare,achievement/rare_achievement_001.fbx
 rare_achievement_002,achievement,R02,레어·등불,금빛 성화대 등불,2,0.8,904,rare,achievement/rare_achievement_002.fbx
